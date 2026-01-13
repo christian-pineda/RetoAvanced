@@ -1,0 +1,7 @@
+Name: Publisher
+Id: g=83546425d8e24c71655c1f613f73b8df
+Type: FolderType
+Children:
+- Name: TankLevel
+  Type: BaseDataVariableType
+  DataType: Int32
